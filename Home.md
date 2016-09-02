@@ -11,9 +11,13 @@ At the moment the following operations are included:
 
 * `svd(A,U,S,Sdiag,Vt)` - Subroutine returning the matrices which belong to the SVD truncated decomposition of a general matrix A(mxn).
 
-For n<=m: `A(mxn) = U(mxm) * S(mxn) * Vt(nxn) = Un(mxn) * Sn(nxn) * Vt(nxn)`
+For n<=m: 
 
-For n>=m: `A(mxn) = U(mxm) * S(mxn) * Vt(nxn) =  U(mxm) * Sn(mxm) * Vtm(mxn)`
+![](http://www.sciweavers.org/upload/Tex2Img_1472816262/render.png)
+
+For n>=m: 
+
+![](http://www.sciweavers.org/upload/Tex2Img_1472816307/render.png)
 
 * `eigenvalues(A,WR,WI,VR)` - Subroutine returning the eigenvalues of a general squared matrix A(nxn) in an array form and right eigenvectors in a matrix form: Eigenvalues real part WR(n), eigenvalues real part WI(n), Right eigenvectors VR(n,n).
 
@@ -21,15 +25,13 @@ For n>=m: `A(mxn) = U(mxm) * S(mxn) * Vt(nxn) =  U(mxm) * Sn(mxm) * Vtm(mxn)`
 
 * `print_eigenvectors(desc,WI,V)` - Subroutine to print the eigenvectors V(nxn).
  
-
 Some procedures within the module have been found in the following sources:
 
-* `inv` - http://fortranwiki.org/fortran/show/Matrix+inversion
+* [`inv`](http://fortranwiki.org/fortran/show/Matrix+inversion)
 
-* `SVD_truncated_U, SVD_truncated_V` - https://people.sc.fsu.edu/~jburkardt/f_src/svd_truncated/svd_truncated.html
+* [`SVD_truncated_U, SVD_truncated_V`](https://people.sc.fsu.edu/~jburkardt/f_src/svd_truncated/svd_truncated.html)
 
-* `print_eigenvalues, print_eigenvectors` https://software.intel.com/sites/products/documentation/doclib/mkl_sa/11/mkl_lapack_examples/sgeev_ex.f.htm
-
+* [`print_eigenvalues, print_eigenvectors`](https://software.intel.com/sites/products/documentation/doclib/mkl_sa/11/mkl_lapack_examples/sgeev_ex.f.htm)
 
 
 
