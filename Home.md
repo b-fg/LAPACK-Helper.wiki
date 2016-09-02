@@ -1,4 +1,4 @@
-# Welcome to the LAPACK Helper wiki!
+## Welcome to the LAPACK Helper wiki!
 
 The LAPACK Helper module allows FORTRAN users to use the LAPACK library in a more compact way.
 The LAPACK subroutines have been simplified in higher-level procedures to simplify its usage.
