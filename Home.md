@@ -28,8 +28,6 @@ Some procedures within the module have been found in the following sources:
 
 * `SVD_truncated_U, SVD_truncated_V` - https://people.sc.fsu.edu/~jburkardt/f_src/svd_truncated/svd_truncated.html
 
-* `SVD_truncated_V` - https://people.sc.fsu.edu/~jburkardt/f_src/svd_truncated/svd_truncated.html
-
 * `print_eigenvalues, print_eigenvectors` https://software.intel.com/sites/products/documentation/doclib/mkl_sa/11/mkl_lapack_examples/sgeev_ex.f.htm
 
 
