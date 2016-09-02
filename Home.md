@@ -22,7 +22,7 @@ For n>=m: `A(mxn) = U(mxm) * S(mxn) * Vt(nxn) =  U(mxm) * Sn(mxm) * Vtm(mxn)`
 * `print_eigenvectors(desc,WI,V)` - Subroutine to print the eigenvectors V(nxn).
  
 
-Procedures within the module might have been written by other authors. Find the list below:
+Some procedures within the module have been found in the following sources:
 
 * `inv` - http://fortranwiki.org/fortran/show/Matrix+inversion
 
