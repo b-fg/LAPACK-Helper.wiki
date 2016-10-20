@@ -12,10 +12,12 @@ At the moment the following operations are included:
 * `svd(A,U,S,Sdiag,Vt)` - Subroutine returning the matrices which belong to the SVD truncated decomposition of a general matrix A(mxn).
 
 For n<=m: V is truncated
+
   `    A(mxn) = U(mxm) * S(mxn)  * Vt(nxn)`
   `           = U(mxm) * Sm(mxm) * Vtm(mxn)` (truncated)
 
 For n>=m: U is truncated
+
   `    A(mxn) = U(mxm)  * S(mxn)  * Vt(nxn)`
   `           = Un(mxn) * Sn(nxn) * Vt(nxn)` (truncated)
 
