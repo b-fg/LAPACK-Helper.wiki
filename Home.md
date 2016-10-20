@@ -11,13 +11,14 @@ At the moment the following operations are included:
 
 * `svd(A,U,S,Sdiag,Vt)` - Subroutine returning the matrices which belong to the SVD truncated decomposition of a general matrix A(mxn).
 
-For n<=m: 
+For n<=m: V is truncated
+  `    A(mxn) = U(mxm) * S(mxn)  * Vt(nxn)`
+  `           = U(mxm) * Sm(mxm) * Vtm(mxn)` (truncated)
 
-![](http://www.sciweavers.org/upload/Tex2Img_1472816262/render.png)
+For n>=m: U is truncated
+  `    A(mxn) = U(mxm)  * S(mxn)  * Vt(nxn)`
+  `           = Un(mxn) * Sn(nxn) * Vt(nxn)` (truncated)
 
-For n>=m: 
-
-![](http://www.sciweavers.org/upload/Tex2Img_1472816307/render.png)
 
 * `eigenvalues(A,WR,WI,VR)` - Subroutine returning the eigenvalues of a general squared matrix A(nxn) in an array form and right eigenvectors in a matrix form: Eigenvalues real part WR(n), eigenvalues real part WI(n), Right eigenvectors VR(n,n).
 
