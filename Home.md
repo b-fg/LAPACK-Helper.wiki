@@ -14,12 +14,12 @@ At the moment the following operations are included:
 For n<=m: V is truncated
 
   `    A(mxn) = U(mxm) * S(mxn)  * Vt(nxn)`
-  `           = U(mxm) * Sm(mxm) * Vtm(mxn)` (truncated)
+  `           = U(mxm) * Sm(mxm) * Vtm(mxn)`
 
 For n>=m: U is truncated
 
   `    A(mxn) = U(mxm)  * S(mxn)  * Vt(nxn)`
-  `           = Un(mxn) * Sn(nxn) * Vt(nxn)` (truncated)
+  `           = Un(mxn) * Sn(nxn) * Vt(nxn)`
 
 
 * `eigenvalues(A,WR,WI,VR)` - Subroutine returning the eigenvalues of a general squared matrix A(nxn) in an array form and right eigenvectors in a matrix form: Eigenvalues real part WR(n), eigenvalues real part WI(n), Right eigenvectors VR(n,n).
